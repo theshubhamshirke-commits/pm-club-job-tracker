@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-16T06:27:54.335499+00:00",
+  "checkedAt": "2026-12-16T21:39:04.302294+00:00",
   "discoveryComplete": false,
   "batches": [
     {
@@ -8,7 +8,7 @@
       "fetchedUrls": [],
       "toolErrors": [],
       "status": "failed",
-      "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci4vwKzyN1C8MbmTmf1yK'}",
+      "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci68RHj7ZJvweD5t9PcEJ'}",
       "recoveredFromSources": 0
     },
     {
@@ -17,7 +17,7 @@
       "fetchedUrls": [],
       "toolErrors": [],
       "status": "failed",
-      "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci4vwLz17v6WXNEbYsxyx'}",
+      "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci68RJi9S7uhjx5GeftGf'}",
       "recoveredFromSources": 0
     },
     {
@@ -26,7 +26,7 @@
       "fetchedUrls": [],
       "toolErrors": [],
       "status": "failed",
-      "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci4vwMpMq9s1Vxg92RPfW'}",
+      "error": "BadRequestError: Error code: 400 - {'type': 'error', 'error': {'type': 'invalid_request_error', 'message': 'Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purchase credits.'}, 'request_id': 'req_011Ci68RKRZ7BCndnhY1CGQN'}",
       "recoveredFromSources": 0
     }
   ],
@@ -37,8 +37,9 @@
   "newCandidatesChecked": 0,
   "addedCount": 0,
   "statusCounts": {
-    "unverified": 77,
-    "open": 4
+    "unverified": 75,
+    "open": 4,
+    "closed": 2
   },
   "checks": [
     {
@@ -62,7 +63,7 @@
       },
       "status": "unverified",
       "reason": "Employer page could not be reached (ReadTimeout)",
-      "checkedAt": "2026-12-16T06:27:19.426120+00:00"
+      "checkedAt": "2026-12-16T21:38:27.986115+00:00"
     },
     {
       "job": {
@@ -82,11 +83,11 @@
         "notes": "12-week consecutive internship. MBA program with expected graduation December 2027 \u2013 June 2028. Most roles at Seattle or Arlington, VA headquarters.",
         "source": "https://amazon.jobs/en/jobs/10509639/product-manager-technical-pmt-intern-summer-2027",
         "dateFound": "2026-10-27",
-        "lastChecked": "2026-12-16T06:27:19.426740+00:00"
+        "lastChecked": "2026-12-16T21:38:27.986646+00:00"
       },
       "status": "open",
       "reason": "Matching employer heading and Apply control",
-      "checkedAt": "2026-12-16T06:27:19.426740+00:00",
+      "checkedAt": "2026-12-16T21:38:27.986646+00:00",
       "finalUrl": "https://amazon.jobs/en/jobs/10509639/product-manager-technical-pmt-intern-summer-2027"
     },
     {
@@ -107,11 +108,11 @@
         "notes": "Not specified",
         "source": "https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632",
         "dateFound": "2026-10-27",
-        "lastChecked": "2026-12-16T06:27:19.427247+00:00"
+        "lastChecked": "2026-12-16T21:38:27.987018+00:00"
       },
       "status": "open",
       "reason": "Matching employer heading and Apply control",
-      "checkedAt": "2026-12-16T06:27:19.427247+00:00",
+      "checkedAt": "2026-12-16T21:38:27.987018+00:00",
       "finalUrl": "https://jobs.intuit.com/job/mountain-view/summer-2027-product-manager-intern/27595/100620927632"
     },
     {
@@ -132,11 +133,11 @@
         "notes": "Not specified",
         "source": "https://www.atlassian.com/company/careers/details/26274",
         "dateFound": "2026-10-27",
-        "lastChecked": "2026-12-16T06:27:19.427542+00:00"
+        "lastChecked": "2026-12-16T21:38:27.987249+00:00"
       },
       "status": "open",
       "reason": "Matching employer heading and Apply control",
-      "checkedAt": "2026-12-16T06:27:19.427542+00:00",
+      "checkedAt": "2026-12-16T21:38:27.987249+00:00",
       "finalUrl": "https://www.atlassian.com/company/careers/details/26274"
     },
     {
@@ -160,7 +161,7 @@
       },
       "status": "unverified",
       "reason": "Matching job heading is not readable",
-      "checkedAt": "2026-12-16T06:27:19.617943+00:00"
+      "checkedAt": "2026-12-16T21:38:28.207519+00:00"
     },
     {
       "job": {
@@ -183,7 +184,7 @@
       },
       "status": "unverified",
       "reason": "Matching job heading is not readable",
-      "checkedAt": "2026-12-16T06:27:19.789512+00:00"
+      "checkedAt": "2026-12-16T21:38:28.622374+00:00"
     },
     {
       "job": {
@@ -206,7 +207,7 @@
       },
       "status": "unverified",
       "reason": "Matching job heading is not readable",
-      "checkedAt": "2026-12-16T06:27:20.001077+00:00"
+      "checkedAt": "2026-12-16T21:38:28.727939+00:00"
     },
     {
       "job": {
@@ -229,7 +230,7 @@
       },
       "status": "unverified",
       "reason": "Ashby did not confirm a listed matching posting and application URL",
-      "checkedAt": "2026-12-16T06:27:20.021269+00:00"
+      "checkedAt": "2026-12-16T21:38:28.907355+00:00"
     },
     {
       "job": {
@@ -252,7 +253,7 @@
       },
       "status": "unverified",
       "reason": "Matching job heading is not readable",
-      "checkedAt": "2026-12-16T06:27:20.081434+00:00"
+      "checkedAt": "2026-12-16T21:38:29.048817+00:00"
     },
     {
       "job": {
@@ -275,7 +276,7 @@
       },
       "status": "unverified",
       "reason": "Workday job endpoint returned 403",
-      "checkedAt": "2026-12-16T06:27:20.260958+00:00"
+      "checkedAt": "2026-12-16T21:38:29.302232+00:00"
     },
     {
       "job": {
@@ -298,7 +299,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:20.264700+00:00"
+      "checkedAt": "2026-12-16T21:38:29.348792+00:00"
     },
     {
       "job": {
@@ -321,7 +322,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:20.264770+00:00"
+      "checkedAt": "2026-12-16T21:38:29.348851+00:00"
     },
     {
       "job": {
@@ -344,7 +345,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:20.264834+00:00"
+      "checkedAt": "2026-12-16T21:38:29.348882+00:00"
     },
     {
       "job": {
@@ -367,7 +368,7 @@
       },
       "status": "unverified",
       "reason": "Matching job heading is not readable",
-      "checkedAt": "2026-12-16T06:27:20.264879+00:00"
+      "checkedAt": "2026-12-16T21:38:29.348913+00:00"
     },
     {
       "job": {
@@ -390,7 +391,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 429",
-      "checkedAt": "2026-12-16T06:27:20.429584+00:00"
+      "checkedAt": "2026-12-16T21:38:29.711275+00:00"
     },
     {
       "job": {
@@ -413,7 +414,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 429",
-      "checkedAt": "2026-12-16T06:27:20.471937+00:00"
+      "checkedAt": "2026-12-16T21:38:29.804050+00:00"
     },
     {
       "job": {
@@ -436,7 +437,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 429",
-      "checkedAt": "2026-12-16T06:27:20.539173+00:00"
+      "checkedAt": "2026-12-16T21:38:29.817764+00:00"
     },
     {
       "job": {
@@ -459,7 +460,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 429",
-      "checkedAt": "2026-12-16T06:27:20.612460+00:00"
+      "checkedAt": "2026-12-16T21:38:29.868180+00:00"
     },
     {
       "job": {
@@ -482,7 +483,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 429",
-      "checkedAt": "2026-12-16T06:27:20.614363+00:00"
+      "checkedAt": "2026-12-16T21:38:29.887251+00:00"
     },
     {
       "job": {
@@ -505,7 +506,7 @@
       },
       "status": "unverified",
       "reason": "Matching job heading is not readable",
-      "checkedAt": "2026-12-16T06:27:20.647377+00:00"
+      "checkedAt": "2026-12-16T21:38:29.939624+00:00"
     },
     {
       "job": {
@@ -526,9 +527,9 @@
         "source": "https://careers.tiktok.com/position/7413234595348613401/detail",
         "dateFound": "2026-10-26"
       },
-      "status": "unverified",
-      "reason": "Matching job heading is not readable",
-      "checkedAt": "2026-12-16T06:27:20.660720+00:00"
+      "status": "closed",
+      "reason": "Employer page reports the posting closed or expired",
+      "checkedAt": "2026-12-16T21:38:29.956235+00:00"
     },
     {
       "job": {
@@ -549,9 +550,9 @@
         "source": "https://careers.tiktok.com/position/7405987623846611201/detail",
         "dateFound": "2026-10-26"
       },
-      "status": "unverified",
-      "reason": "Matching job heading is not readable",
-      "checkedAt": "2026-12-16T06:27:20.679528+00:00"
+      "status": "closed",
+      "reason": "Employer page reports the posting closed or expired",
+      "checkedAt": "2026-12-16T21:38:30.083594+00:00"
     },
     {
       "job": {
@@ -574,7 +575,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 429",
-      "checkedAt": "2026-12-16T06:27:21.418253+00:00"
+      "checkedAt": "2026-12-16T21:38:31.084451+00:00"
     },
     {
       "job": {
@@ -597,7 +598,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 429",
-      "checkedAt": "2026-12-16T06:27:21.463855+00:00"
+      "checkedAt": "2026-12-16T21:38:31.140064+00:00"
     },
     {
       "job": {
@@ -620,7 +621,7 @@
       },
       "status": "unverified",
       "reason": "Employer page could not be reached (ReadTimeout)",
-      "checkedAt": "2026-12-16T06:27:21.504005+00:00"
+      "checkedAt": "2026-12-16T21:38:31.222441+00:00"
     },
     {
       "job": {
@@ -643,7 +644,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 202",
-      "checkedAt": "2026-12-16T06:27:22.459079+00:00"
+      "checkedAt": "2026-12-16T21:38:31.712330+00:00"
     },
     {
       "job": {
@@ -666,7 +667,7 @@
       },
       "status": "unverified",
       "reason": "Workday job endpoint returned 403",
-      "checkedAt": "2026-12-16T06:27:22.538189+00:00"
+      "checkedAt": "2026-12-16T21:38:31.962379+00:00"
     },
     {
       "job": {
@@ -689,7 +690,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 429",
-      "checkedAt": "2026-12-16T06:27:22.588798+00:00"
+      "checkedAt": "2026-12-16T21:38:32.371399+00:00"
     },
     {
       "job": {
@@ -712,7 +713,7 @@
       },
       "status": "unverified",
       "reason": "Matching job heading is not readable",
-      "checkedAt": "2026-12-16T06:27:22.625526+00:00"
+      "checkedAt": "2026-12-16T21:38:32.437239+00:00"
     },
     {
       "job": {
@@ -735,7 +736,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:22.815832+00:00"
+      "checkedAt": "2026-12-16T21:38:32.488415+00:00"
     },
     {
       "job": {
@@ -758,7 +759,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:22.815896+00:00"
+      "checkedAt": "2026-12-16T21:38:32.488505+00:00"
     },
     {
       "job": {
@@ -781,7 +782,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:22.815949+00:00"
+      "checkedAt": "2026-12-16T21:38:32.488550+00:00"
     },
     {
       "job": {
@@ -804,7 +805,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:22.815998+00:00"
+      "checkedAt": "2026-12-16T21:38:32.488587+00:00"
     },
     {
       "job": {
@@ -827,7 +828,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:22.816038+00:00"
+      "checkedAt": "2026-12-16T21:38:32.488617+00:00"
     },
     {
       "job": {
@@ -850,7 +851,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:22.816075+00:00"
+      "checkedAt": "2026-12-16T21:38:32.488644+00:00"
     },
     {
       "job": {
@@ -873,7 +874,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:22.816129+00:00"
+      "checkedAt": "2026-12-16T21:38:32.488665+00:00"
     },
     {
       "job": {
@@ -896,7 +897,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:22.816170+00:00"
+      "checkedAt": "2026-12-16T21:38:32.488691+00:00"
     },
     {
       "job": {
@@ -919,7 +920,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:22.816237+00:00"
+      "checkedAt": "2026-12-16T21:38:32.488720+00:00"
     },
     {
       "job": {
@@ -942,7 +943,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:22.816279+00:00"
+      "checkedAt": "2026-12-16T21:38:32.488747+00:00"
     },
     {
       "job": {
@@ -965,7 +966,7 @@
       },
       "status": "unverified",
       "reason": "Matching job heading is not readable",
-      "checkedAt": "2026-12-16T06:27:22.816320+00:00"
+      "checkedAt": "2026-12-16T21:38:32.488780+00:00"
     },
     {
       "job": {
@@ -988,7 +989,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 429",
-      "checkedAt": "2026-12-16T06:27:22.953996+00:00"
+      "checkedAt": "2026-12-16T21:38:32.670748+00:00"
     },
     {
       "job": {
@@ -1011,7 +1012,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.007541+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746386+00:00"
     },
     {
       "job": {
@@ -1034,7 +1035,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.007607+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746453+00:00"
     },
     {
       "job": {
@@ -1057,7 +1058,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.007645+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746481+00:00"
     },
     {
       "job": {
@@ -1080,7 +1081,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.007678+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746529+00:00"
     },
     {
       "job": {
@@ -1103,7 +1104,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.007716+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746557+00:00"
     },
     {
       "job": {
@@ -1126,7 +1127,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.007752+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746583+00:00"
     },
     {
       "job": {
@@ -1149,7 +1150,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.007784+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746605+00:00"
     },
     {
       "job": {
@@ -1172,7 +1173,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.007819+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746631+00:00"
     },
     {
       "job": {
@@ -1195,7 +1196,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.007850+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746653+00:00"
     },
     {
       "job": {
@@ -1218,7 +1219,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.007882+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746675+00:00"
     },
     {
       "job": {
@@ -1241,7 +1242,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.007910+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746693+00:00"
     },
     {
       "job": {
@@ -1264,7 +1265,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.007941+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746715+00:00"
     },
     {
       "job": {
@@ -1287,7 +1288,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.007972+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746736+00:00"
     },
     {
       "job": {
@@ -1310,7 +1311,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.008001+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746756+00:00"
     },
     {
       "job": {
@@ -1333,7 +1334,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 429",
-      "checkedAt": "2026-12-16T06:27:23.008028+00:00"
+      "checkedAt": "2026-12-16T21:38:32.746774+00:00"
     },
     {
       "job": {
@@ -1356,7 +1357,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 429",
-      "checkedAt": "2026-12-16T06:27:23.045731+00:00"
+      "checkedAt": "2026-12-16T21:38:32.820066+00:00"
     },
     {
       "job": {
@@ -1379,7 +1380,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.135994+00:00"
+      "checkedAt": "2026-12-16T21:38:32.879347+00:00"
     },
     {
       "job": {
@@ -1402,7 +1403,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.136052+00:00"
+      "checkedAt": "2026-12-16T21:38:32.879411+00:00"
     },
     {
       "job": {
@@ -1425,7 +1426,7 @@
       },
       "status": "unverified",
       "reason": "Employer page could not be reached (ReadTimeout)",
-      "checkedAt": "2026-12-16T06:27:23.136088+00:00"
+      "checkedAt": "2026-12-16T21:38:32.879437+00:00"
     },
     {
       "job": {
@@ -1448,7 +1449,7 @@
       },
       "status": "unverified",
       "reason": "Source redirected away from a matching employer posting",
-      "checkedAt": "2026-12-16T06:27:23.215470+00:00"
+      "checkedAt": "2026-12-16T21:38:33.030428+00:00"
     },
     {
       "job": {
@@ -1471,7 +1472,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.454323+00:00"
+      "checkedAt": "2026-12-16T21:38:33.347457+00:00"
     },
     {
       "job": {
@@ -1494,7 +1495,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.454389+00:00"
+      "checkedAt": "2026-12-16T21:38:33.347555+00:00"
     },
     {
       "job": {
@@ -1517,7 +1518,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:23.454428+00:00"
+      "checkedAt": "2026-12-16T21:38:33.347585+00:00"
     },
     {
       "job": {
@@ -1540,7 +1541,7 @@
       },
       "status": "unverified",
       "reason": "Source redirected away from a matching employer posting",
-      "checkedAt": "2026-12-16T06:27:23.454470+00:00"
+      "checkedAt": "2026-12-16T21:38:33.347616+00:00"
     },
     {
       "job": {
@@ -1563,7 +1564,7 @@
       },
       "status": "unverified",
       "reason": "Employer page could not be reached (ReadTimeout)",
-      "checkedAt": "2026-12-16T06:27:23.634266+00:00"
+      "checkedAt": "2026-12-16T21:38:33.581946+00:00"
     },
     {
       "job": {
@@ -1586,7 +1587,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:49.656666+00:00"
+      "checkedAt": "2026-12-16T21:38:58.137897+00:00"
     },
     {
       "job": {
@@ -1609,7 +1610,7 @@
       },
       "status": "unverified",
       "reason": "Workday job endpoint returned 403",
-      "checkedAt": "2026-12-16T06:27:49.656787+00:00"
+      "checkedAt": "2026-12-16T21:38:58.137992+00:00"
     },
     {
       "job": {
@@ -1632,7 +1633,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:50.032189+00:00"
+      "checkedAt": "2026-12-16T21:38:58.652171+00:00"
     },
     {
       "job": {
@@ -1655,7 +1656,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:50.032281+00:00"
+      "checkedAt": "2026-12-16T21:38:58.652253+00:00"
     },
     {
       "job": {
@@ -1678,7 +1679,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:50.032330+00:00"
+      "checkedAt": "2026-12-16T21:38:58.652289+00:00"
     },
     {
       "job": {
@@ -1701,7 +1702,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:50.032364+00:00"
+      "checkedAt": "2026-12-16T21:38:58.652312+00:00"
     },
     {
       "job": {
@@ -1724,7 +1725,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 429",
-      "checkedAt": "2026-12-16T06:27:50.032395+00:00"
+      "checkedAt": "2026-12-16T21:38:58.652336+00:00"
     },
     {
       "job": {
@@ -1747,7 +1748,7 @@
       },
       "status": "unverified",
       "reason": "Matching job heading is not readable",
-      "checkedAt": "2026-12-16T06:27:50.081746+00:00"
+      "checkedAt": "2026-12-16T21:38:58.725551+00:00"
     },
     {
       "job": {
@@ -1770,7 +1771,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:51.069507+00:00"
+      "checkedAt": "2026-12-16T21:38:59.688161+00:00"
     },
     {
       "job": {
@@ -1793,7 +1794,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:51.069574+00:00"
+      "checkedAt": "2026-12-16T21:38:59.688225+00:00"
     },
     {
       "job": {
@@ -1813,11 +1814,11 @@
         "notes": "Not specified",
         "source": "https://job-boards.greenhouse.io/gofundme/jobs/8304644",
         "dateFound": "2026-11-02",
-        "lastChecked": "2026-12-16T06:27:51.069614+00:00"
+        "lastChecked": "2026-12-16T21:38:59.688255+00:00"
       },
       "status": "open",
       "reason": "Matching employer heading and Apply control",
-      "checkedAt": "2026-12-16T06:27:51.069614+00:00",
+      "checkedAt": "2026-12-16T21:38:59.688255+00:00",
       "finalUrl": "https://job-boards.greenhouse.io/gofundme/jobs/8304644"
     },
     {
@@ -1841,7 +1842,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:51.265940+00:00"
+      "checkedAt": "2026-12-16T21:38:59.930779+00:00"
     },
     {
       "job": {
@@ -1864,7 +1865,7 @@
       },
       "status": "unverified",
       "reason": "Employer page returned HTTP 429",
-      "checkedAt": "2026-12-16T06:27:51.265995+00:00"
+      "checkedAt": "2026-12-16T21:38:59.930835+00:00"
     },
     {
       "job": {
@@ -1887,7 +1888,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:51.299943+00:00"
+      "checkedAt": "2026-12-16T21:38:59.995850+00:00"
     },
     {
       "job": {
@@ -1910,7 +1911,7 @@
       },
       "status": "unverified",
       "reason": "Source is not a specific recognized employer/ATS posting",
-      "checkedAt": "2026-12-16T06:27:51.300005+00:00"
+      "checkedAt": "2026-12-16T21:38:59.995915+00:00"
     }
   ]
 }
